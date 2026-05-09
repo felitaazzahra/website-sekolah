@@ -1,0 +1,58 @@
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: #FCE4EC; /* Latar belakang pink pastel sangat lembut */
+    color: #4A4A4A;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+header {
+    background-color: #F8BBD0; /* Header pink pastel medium */
+    color: #880E4F; /* Teks pink gelap agar kontras dan mudah dibaca */
+    padding: 30px 20px;
+    border-bottom: 3px solid #F06292;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+header p {
+    margin: 5px 0 0 0;
+    font-style: italic;
+}
+
+main {
+    padding: 40px 20px;
+    background-color: #ffffff;
+    margin: 30px auto;
+    max-width: 600px;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(240, 98, 146, 0.15); /* Shadow bernuansa pink */
+}
+
+h2 {
+    color: #C2185B;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background-color: #F06292; /* Tombol pink pastel cerah */
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(240, 98, 146, 0.3);
+}
+
+button:hover {
+    background-color: #EC407A; /* Pink sedikit lebih gelap saat di-hover */
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(240, 98, 146, 0.4);
+}
