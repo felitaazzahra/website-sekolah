@@ -1,3 +1,3 @@
 function pesan() {
-    alert("✨ Yay! Deployment berhasil berjalan dengan lancar! ✨");
+  alert("✨Yay! Deployment berhasil berjalan dengan lancar! ✨");
 }
